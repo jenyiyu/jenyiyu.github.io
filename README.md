@@ -1,7 +1,7 @@
 # Presentation
-*[20261130 普通社會學 Week 13](https://docs.google.com/presentation/d/e/2PACX-1vTlNDnZuAikA3NzsI68cVVNH8Gon3PIAdaZS4WxmahD0cB1fLNd3XbQS1x4N20OPV1B1_LdWHLbySNM/pub?start=false&loop=false&delayms=3000)
+*[20261130 普通社會學 Week 13]()
 
-*[20261123 性別、醫療與健康 Week 12]()
+*[20261130 性別、醫療與健康 Week 13](https://docs.google.com/presentation/d/e/2PACX-1vRDwwBXupddl1fYRgbS3KKkV-xCcFGDFF58b8v4JClPiGoKXJbXvMM-CwMfqBgMpT11QIuYPPCPmfbj/pub?start=false&loop=false&delayms=3000)
 
 *[20261007 性別研究導論 Week 5]()
 
