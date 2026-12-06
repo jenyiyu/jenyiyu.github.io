@@ -1,5 +1,7 @@
 # Presentation
-*[20261130 普通社會學 Week 13]()
+*[20261130 普通社會學 Week 13](https://docs.google.com/presentation/d/e/2PACX-1vTlNDnZuAikA3NzsI68cVVNH8Gon3PIAdaZS4WxmahD0cB1fLNd3XbQS1x4N20OPV1B1_LdWHLbySNM/pub?start=false&loop=false&delayms=3000)
+
+*[20261207 普通社會學 Week 14]()
 
 *[20261130 性別、醫療與健康 Week 13]()
 
