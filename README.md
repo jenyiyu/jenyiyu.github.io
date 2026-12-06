@@ -1,13 +1,13 @@
 # Presentation
 *[20261130 普通社會學 Week 13](https://docs.google.com/presentation/d/e/2PACX-1vTlNDnZuAikA3NzsI68cVVNH8Gon3PIAdaZS4WxmahD0cB1fLNd3XbQS1x4N20OPV1B1_LdWHLbySNM/pub?start=false&loop=false&delayms=3000)
 
-*[20261207 普通社會學 Week 14]()
+*[20261207 普通社會學 Week 14](https://docs.google.com/presentation/d/e/2PACX-1vQl0P4W8fw11L5_dMkIaoP4MxKI29DViZzNHJ2Cb8nk-9NsF7VjlbVa5V8dc4U3WL6uQVtQQk7Ww_ph/pub?start=false&loop=false&delayms=3000)
 
 *[20261130 性別、醫療與健康 Week 13]()
 
 *[20261007 性別研究導論 Week 5]()
 
-*[20261203 人社院倫理課程](https://docs.google.com/presentation/d/e/2PACX-1vTyvi5TsghxDOVRXAHMxmfQ-oQNwiRqZ5Q3E2KPqJWwaFxkhBLOnwoDby5hvK5kaIF6OXszxuNce-_N/pub?start=false&loop=false&delayms=3000)
+*[20261203 人社院倫理課程]()
 
 *[20261003 社會學會 x 女學會論壇]()
 
