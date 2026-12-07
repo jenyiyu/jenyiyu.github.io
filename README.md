@@ -3,7 +3,7 @@
 
 *[20261207 普通社會學 Week 14](https://docs.google.com/presentation/d/e/2PACX-1vQl0P4W8fw11L5_dMkIaoP4MxKI29DViZzNHJ2Cb8nk-9NsF7VjlbVa5V8dc4U3WL6uQVtQQk7Ww_ph/pub?start=false&loop=false&delayms=3000)
 
-*[20261130 性別、醫療與健康 Week 13]()
+*[20261207 性別、醫療與健康 Week 14](https://docs.google.com/presentation/d/e/2PACX-1vQwG8bx-ypMcW-YwnLpxReU6Xu_UUqifSo9fTn59WlsFjS5YTNqzDBuDZnehK8s0UPWADw4zMCnWmmF/pub?start=false&loop=false&delayms=3000)
 
 *[20261007 性別研究導論 Week 5]()
 
