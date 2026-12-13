@@ -1,13 +1,11 @@
 # Presentation
-*[20261130 普通社會學 Week 13]()
+*[20261214 普通社會學 Week 15](https://docs.google.com/presentation/d/e/2PACX-1vRLueo0KkImGet5R74inWN7OPmBUul3NByUIbKzfR9UIhNohToYedYI_PxC82W5CREO60oyiGzC0_8U/pub?start=false&loop=false&delayms=3000)
 
-*[20261207 普通社會學 Week 14]()
-
-*[20261207 性別、醫療與健康 Week 14]()
+*[20261214 性別、醫療與健康 Week 15]()
 
 *[20261007 性別研究導論 Week 5]()
 
-*[20261209 基因與社會行為](https://docs.google.com/presentation/d/e/2PACX-1vS0-V5W4WBMcdIjzgtvwVtP8E6gm5gj2FdmAGqv2d8x2mc-WwlkSPDdwVZPPK3Z4e8kxnfmc0ER_QW0/pub?start=false&loop=false&delayms=3000)
+*[20261209 基因與社會行為]()
 
 *[20261003 社會學會 x 女學會論壇]()
 
