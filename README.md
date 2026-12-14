@@ -1,7 +1,7 @@
 # Presentation
-*[20261214 普通社會學 Week 15](https://docs.google.com/presentation/d/e/2PACX-1vRLueo0KkImGet5R74inWN7OPmBUul3NByUIbKzfR9UIhNohToYedYI_PxC82W5CREO60oyiGzC0_8U/pub?start=false&loop=false&delayms=3000)
+*[20261214 普通社會學 Week 15]()
 
-*[20261214 性別、醫療與健康 Week 15]()
+*[20261214 性別、醫療與健康 Week 15](https://docs.google.com/presentation/d/e/2PACX-1vQth4TU5S1RZdycPwiTzyFmk_2cNh1W37aHUNsNEhPgnuM-0k0pwiz4vHCDf6Z7q5X_U0IkKFSdfrA4/pub?start=false&loop=false&delayms=3000)
 
 *[20261007 性別研究導論 Week 5]()
 
