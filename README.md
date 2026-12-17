@@ -5,13 +5,11 @@
 
 *[20261007 性別研究導論 Week 5]()
 
-*[20261209 基因與社會行為]()
+*[20261217 愛上AI 愛/礙了誰？](https://docs.google.com/presentation/d/e/2PACX-1vToPkGlE5r2dCusvpuDWR9qQVrK9zCI0DhY8HIEVZnhNf2j1_cWEeuGUWW0Ud-Yz5wek6YzP3_k1iR1/pub?start=false&loop=false&delayms=3000)
 
 *[20261003 社會學會 x 女學會論壇]()
 
 *[20261003 性別暴力科技防治方案]()
-
-*[20260919 愛上AI 愛/礙了誰？]()
 
 *[20260727 我是媽媽也是一位女性主義者]()
 
